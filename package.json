@@ -1,0 +1,21 @@
+{
+  "name": "llm-observability",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Instrumentation, cost reporting and per-feature budget guard for LLM calls, backed by an append-only JSONL store",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "test": "node --test 'src/**/*.test.ts'",
+    "typecheck": "tsc --noEmit",
+    "measure": "node scripts/measure.ts",
+    "demo": "node scripts/demo.ts",
+    "report": "node scripts/report.ts",
+    "fixture": "node scripts/make-fixture.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}
