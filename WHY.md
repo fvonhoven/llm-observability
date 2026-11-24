@@ -20,4 +20,4 @@ Add a `runs/` rotation. One JSONL file grows forever. Rotating daily, with the r
 
 Emit the record as an OpenTelemetry span attribute set too. The record is already the right shape. A team that has a tracing backend should be able to keep this layer's typing and budget guard and drop the file store.
 
-The synthetic fixture came first because the repo was built without API keys. The README numbers now come from a live run, recorded and replayable. That run also found a bug: live mode stamped each record with the wall clock, so a run that took a few minutes was reported as one day and the monthly projection came out seven times too high. Both modes now use the workload's timestamps.
+The synthetic fixture came first because the repo was built without API keys. The live run that replaced it found a bug: records were stamped with the wall clock, so a few minutes counted as one day and the monthly projection came out seven times too high. Both modes now use the workload's timestamps.
