@@ -3,7 +3,7 @@
 export const FEATURES = ["summarize", "classify", "extract", "chat"] as const;
 export type Feature = (typeof FEATURES)[number];
 
-export const MODELS = ["claude-sonnet-4-5", "claude-haiku-4-5", "gpt-4o-mini"] as const;
+export const MODELS = ["claude-sonnet-5-5", "claude-haiku-5-5", "gpt-4o-mini"] as const;
 export type Model = (typeof MODELS)[number];
 
 // One line in the JSONL store. Every model call produces exactly one record,

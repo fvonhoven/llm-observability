@@ -11,11 +11,11 @@ const ok = (inputTokens: number, outputTokens: number, latencyMs = 250): ChatRes
   toolCalls: [],
   usage: { inputTokens, outputTokens },
   latencyMs,
-  model: "claude-haiku-4-5",
+  model: "claude-haiku-5-5",
   stopReason: "end_turn",
 });
 
-const req = (content: string, model = "claude-haiku-4-5"): ChatRequest => ({ model, messages: [{ role: "user", content }] });
+const req = (content: string, model = "claude-haiku-5-5"): ChatRequest => ({ model, messages: [{ role: "user", content }] });
 
 function fixedClock(start = "2026-09-01T10:00:00.000Z"): () => string {
   let t = Date.parse(start);
@@ -34,13 +34,13 @@ describe("instrument", () => {
     assert.equal(result.response.text, "answer");
     const r = result.record;
     assert.equal(r.feature, "classify");
-    assert.equal(r.model, "claude-haiku-4-5");
+    assert.equal(r.model, "claude-haiku-5-5");
     assert.equal(r.latencyMs, 333);
     assert.equal(r.inputTokens, 1000);
     assert.equal(r.outputTokens, 200);
     // haiku: 1000 * 1.00 + 200 * 5.00 per million = 0.002
-    assert.equal(r.costUsd, costUsd("claude-haiku-4-5", 1000, 200));
-    assert.ok(Math.abs(r.costUsd - 0.002) < 1e-12);
+    assert.equal(r.costUsd, costUsd("claude-haiku-5-5", 1000, 200));
+    assert.ok(Math.abs(r.costUsd - 0.0002) < 1e-12);
     assert.equal(r.error, null);
     assert.match(r.promptHash, /^[0-9a-f]{12}$/);
     assert.equal(r.promptPreview, "Ticket: two charges for one seat");
@@ -59,7 +59,7 @@ describe("instrument", () => {
     const a = await llm.call("chat", req("hello"));
     const b = await llm.call("chat", req("hello"));
     const c = await llm.call("chat", req("hello!"));
-    const d = await llm.call("chat", req("hello", "claude-sonnet-4-5"));
+    const d = await llm.call("chat", req("hello", "claude-sonnet-5-5"));
     if (a.kind !== "ok" || b.kind !== "ok" || c.kind !== "ok" || d.kind !== "ok") assert.fail("expected ok");
     assert.equal(a.record.promptHash, b.record.promptHash);
     assert.notEqual(a.record.promptHash, c.record.promptHash);
@@ -99,14 +99,14 @@ describe("instrument", () => {
     let providerCalls = 0;
     const client: ChatClient = async () => {
       providerCalls += 1;
-      return ok(100000, 0); // haiku: 100k input tokens = $0.10 per call
+      return ok(100000, 0); // haiku: 100k input tokens = $0.01 per call
     };
-    const guard = new BudgetGuard({ chat: 0.25 });
+    const guard = new BudgetGuard({ chat: 0.025 });
     const llm = instrument({ client, store, guard, now: fixedClock() });
 
     const kinds: string[] = [];
     for (let i = 0; i < 5; i++) kinds.push((await llm.call("chat", req("hi"))).kind);
-    // Calls 1..3 spend 0.10 each; before call 4 spend is 0.30 >= 0.25 so it is blocked.
+    // Calls 1..3 spend 0.01 each; before call 4 spend is 0.03 >= 0.025 so it is blocked.
     assert.deepEqual(kinds, ["ok", "ok", "ok", "budget_exceeded", "budget_exceeded"]);
     assert.equal(providerCalls, 3);
     assert.equal(store.readAll().records.length, 3);
@@ -116,8 +116,8 @@ describe("instrument", () => {
     if (last.kind === "budget_exceeded") {
       assert.equal(last.budget.kind, "BudgetExceeded");
       assert.equal(last.budget.feature, "chat");
-      assert.ok(Math.abs(last.budget.spentUsd - 0.3) < 1e-9);
-      assert.equal(last.budget.budgetUsd, 0.25);
+      assert.ok(Math.abs(last.budget.spentUsd - 0.03) < 1e-9);
+      assert.equal(last.budget.budgetUsd, 0.025);
       assert.equal(last.budget.day, "2026-09-01");
     }
 
@@ -128,11 +128,11 @@ describe("instrument", () => {
 
   it("guard seeded from existing records remembers spend across a restart", async () => {
     const store = memoryStore();
-    const first = instrument({ client: async () => ok(100000, 0), store, guard: new BudgetGuard({ chat: 0.15 }), now: fixedClock() });
+    const first = instrument({ client: async () => ok(100000, 0), store, guard: new BudgetGuard({ chat: 0.015 }), now: fixedClock() });
     await first.call("chat", req("a"));
     await first.call("chat", req("b"));
 
-    const guard = new BudgetGuard({ chat: 0.15 });
+    const guard = new BudgetGuard({ chat: 0.015 });
     guard.load(store.readAll().records);
     const second = instrument({ client: async () => ok(1, 1), store, guard, now: fixedClock() });
     assert.equal((await second.call("chat", req("c"))).kind, "budget_exceeded");

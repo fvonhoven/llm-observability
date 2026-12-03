@@ -32,12 +32,12 @@ let t = Date.parse("2026-09-11T09:00:00Z");
 const llm = instrument({ client: fake, store, guard, now: () => new Date((t += 60_000)).toISOString() });
 
 const plan: [string, string, string][] = [
-  ["summarize", "claude-sonnet-4-5", "Document: Q3 incident review. Summarize it in five bullet points."],
-  ["classify", "claude-sonnet-4-5", "Ticket: My invoice shows two charges for the same seat."],
-  ["extract", "claude-sonnet-4-5", "Record: status page outage report, 2026-09-10 03:14 UTC"],
-  ["chat", "claude-sonnet-4-5", "Write a long, detailed explanation of every plan we offer, with examples for each tier and a comparison table."],
-  ["chat", "claude-sonnet-4-5", "Now do the same for the enterprise add-ons, including SSO, audit logs, and the data residency options."],
-  ["chat", "claude-sonnet-4-5", "Thanks. One more: what does error E2201 mean?"],
+  ["summarize", "claude-sonnet-5-5", "Document: Q3 incident review. Summarize it in five bullet points."],
+  ["classify", "claude-sonnet-5-5", "Ticket: My invoice shows two charges for the same seat."],
+  ["extract", "claude-sonnet-5-5", "Record: status page outage report, 2026-09-10 03:14 UTC"],
+  ["chat", "claude-sonnet-5-5", "Write a long, detailed explanation of every plan we offer, with examples for each tier and a comparison table."],
+  ["chat", "claude-sonnet-5-5", "Now do the same for the enterprise add-ons, including SSO, audit logs, and the data residency options."],
+  ["chat", "claude-sonnet-5-5", "Thanks. One more: what does error E2201 mean?"],
 ];
 
 console.log("== Trace ==");

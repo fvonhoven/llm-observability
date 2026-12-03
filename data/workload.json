@@ -4,7 +4,7 @@
     {
       "timestamp": "2026-09-01T08:22:06.000Z",
       "feature": "classify",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: Is there a student discount?",
       "maxTokens": 112
@@ -12,7 +12,7 @@
     {
       "timestamp": "2026-09-01T09:02:48.000Z",
       "feature": "classify",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: My invoice for August shows two charges for the same seat.",
       "maxTokens": 112
@@ -20,7 +20,7 @@
     {
       "timestamp": "2026-09-01T10:12:44.000Z",
       "feature": "classify",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: The export button does nothing on Firefox 130.",
       "maxTokens": 112
@@ -28,7 +28,7 @@
     {
       "timestamp": "2026-09-01T10:27:28.000Z",
       "feature": "classify",
-      "model": "claude-haiku-4-5",
+      "model": "claude-haiku-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: We were charged after cancelling the plan last month.",
       "maxTokens": 112
@@ -36,7 +36,7 @@
     {
       "timestamp": "2026-09-01T11:02:04.000Z",
       "feature": "summarize",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You summarize internal documents in five bullet points for a busy reader.",
       "prompt": "Document: Security audit findings and remediation plan, 31 items. Summarize it in five bullet points.",
       "maxTokens": 520
@@ -44,7 +44,7 @@
     {
       "timestamp": "2026-09-01T11:22:26.000Z",
       "feature": "classify",
-      "model": "claude-haiku-4-5",
+      "model": "claude-haiku-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: Webhook deliveries stopped at 03:14 UTC and never resumed.",
       "maxTokens": 112
@@ -52,7 +52,7 @@
     {
       "timestamp": "2026-09-01T12:36:59.000Z",
       "feature": "extract",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Extract every named entity, date, amount and identifier from the record as JSON.",
       "prompt": "Record: Lab report: sample 44-B, pH 7.2, turbidity 1.1 NTU, collected 08-30",
       "maxTokens": 420
@@ -60,7 +60,7 @@
     {
       "timestamp": "2026-09-01T14:07:32.000Z",
       "feature": "chat",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You are the in-app assistant for a SaaS analytics product. Be brief and accurate.",
       "prompt": "Turn these bullet points into a paragraph for the changelog.",
       "maxTokens": 580
@@ -68,7 +68,7 @@
     {
       "timestamp": "2026-09-01T14:13:49.000Z",
       "feature": "classify",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: Search returns results from a workspace I left.",
       "maxTokens": 112
@@ -76,7 +76,7 @@
     {
       "timestamp": "2026-09-01T15:42:33.000Z",
       "feature": "classify",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: Is there a student discount?",
       "maxTokens": 112
@@ -84,7 +84,7 @@
     {
       "timestamp": "2026-09-01T16:51:28.000Z",
       "feature": "summarize",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You summarize internal documents in five bullet points for a busy reader.",
       "prompt": "Document: Design doc: moving the ingestion pipeline from cron to queue workers. Summarize it in five bullet points.",
       "maxTokens": 520
@@ -92,7 +92,7 @@
     {
       "timestamp": "2026-09-01T17:03:20.000Z",
       "feature": "extract",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Extract every named entity, date, amount and identifier from the record as JSON.",
       "prompt": "Record: Resume: staff engineer, 11 years, Go and TypeScript, Denver",
       "maxTokens": 420
@@ -100,7 +100,7 @@
     {
       "timestamp": "2026-09-01T17:03:26.000Z",
       "feature": "chat",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You are the in-app assistant for a SaaS analytics product. Be brief and accurate.",
       "prompt": "Give me three subject lines for the onboarding email.",
       "maxTokens": 580
@@ -108,7 +108,7 @@
     {
       "timestamp": "2026-09-01T17:05:55.000Z",
       "feature": "chat",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You are the in-app assistant for a SaaS analytics product. Be brief and accurate.",
       "prompt": "Turn these bullet points into a paragraph for the changelog.",
       "maxTokens": 580
@@ -116,7 +116,7 @@
     {
       "timestamp": "2026-09-01T18:07:32.000Z",
       "feature": "classify",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: My invoice for August shows two charges for the same seat.",
       "maxTokens": 112
@@ -124,7 +124,7 @@
     {
       "timestamp": "2026-09-01T18:12:01.000Z",
       "feature": "extract",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Extract every named entity, date, amount and identifier from the record as JSON.",
       "prompt": "Record: Receipt: 2 nights hotel, 418.60 USD, client visit",
       "maxTokens": 420
@@ -132,7 +132,7 @@
     {
       "timestamp": "2026-09-01T18:16:28.000Z",
       "feature": "chat",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You are the in-app assistant for a SaaS analytics product. Be brief and accurate.",
       "prompt": "Explain the difference between our Team and Business plans.",
       "maxTokens": 580
@@ -140,7 +140,7 @@
     {
       "timestamp": "2026-09-01T18:41:24.000Z",
       "feature": "classify",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: The export button does nothing on Firefox 130.",
       "maxTokens": 112
@@ -148,7 +148,7 @@
     {
       "timestamp": "2026-09-01T19:38:12.000Z",
       "feature": "extract",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Extract every named entity, date, amount and identifier from the record as JSON.",
       "prompt": "Record: Meeting notes 09-03: decided to sunset the v1 API on 2027-01-31",
       "maxTokens": 420
@@ -156,7 +156,7 @@
     {
       "timestamp": "2026-09-02T09:16:37.000Z",
       "feature": "extract",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Extract every named entity, date, amount and identifier from the record as JSON.",
       "prompt": "Record: Meeting notes 09-03: decided to sunset the v1 API on 2027-01-31",
       "maxTokens": 420
@@ -164,7 +164,7 @@
     {
       "timestamp": "2026-09-02T10:46:47.000Z",
       "feature": "summarize",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You summarize internal documents in five bullet points for a busy reader.",
       "prompt": "Document: Design doc: moving the ingestion pipeline from cron to queue workers. Summarize it in five bullet points.",
       "maxTokens": 520
@@ -172,7 +172,7 @@
     {
       "timestamp": "2026-09-02T11:08:26.000Z",
       "feature": "classify",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: Please delete my account and all my data.",
       "maxTokens": 112
@@ -188,7 +188,7 @@
     {
       "timestamp": "2026-09-02T14:24:44.000Z",
       "feature": "summarize",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You summarize internal documents in five bullet points for a busy reader.",
       "prompt": "Document: Design doc: moving the ingestion pipeline from cron to queue workers. Summarize it in five bullet points.",
       "maxTokens": 520
@@ -196,7 +196,7 @@
     {
       "timestamp": "2026-09-02T15:19:19.000Z",
       "feature": "extract",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Extract every named entity, date, amount and identifier from the record as JSON.",
       "prompt": "Record: Purchase order PO-7710, 120 units SKU 3391, delivery by 09-20",
       "maxTokens": 420
@@ -204,7 +204,7 @@
     {
       "timestamp": "2026-09-02T16:06:18.000Z",
       "feature": "extract",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Extract every named entity, date, amount and identifier from the record as JSON.",
       "prompt": "Record: Invoice 2291 from Northwind Supplies, due 2026-10-01, total 4,820.00 USD",
       "maxTokens": 420
@@ -212,7 +212,7 @@
     {
       "timestamp": "2026-09-02T16:14:16.000Z",
       "feature": "extract",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Extract every named entity, date, amount and identifier from the record as JSON.",
       "prompt": "Record: Lease agreement, 1200 sq ft office, 36 months, 2 months free",
       "maxTokens": 420
@@ -220,7 +220,7 @@
     {
       "timestamp": "2026-09-02T18:40:16.000Z",
       "feature": "classify",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: How do I change the email on my account?",
       "maxTokens": 112
@@ -228,7 +228,7 @@
     {
       "timestamp": "2026-09-02T19:07:20.000Z",
       "feature": "chat",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You are the in-app assistant for a SaaS analytics product. Be brief and accurate.",
       "prompt": "Summarize what changed in the billing page this month.",
       "maxTokens": 580
@@ -236,7 +236,7 @@
     {
       "timestamp": "2026-09-02T19:34:02.000Z",
       "feature": "extract",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Extract every named entity, date, amount and identifier from the record as JSON.",
       "prompt": "Record: Invoice 2291 from Northwind Supplies, due 2026-10-01, total 4,820.00 USD",
       "maxTokens": 420
@@ -252,7 +252,7 @@
     {
       "timestamp": "2026-09-03T09:55:38.000Z",
       "feature": "extract",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Extract every named entity, date, amount and identifier from the record as JSON.",
       "prompt": "Record: Resume: staff engineer, 11 years, Go and TypeScript, Denver",
       "maxTokens": 420
@@ -260,7 +260,7 @@
     {
       "timestamp": "2026-09-03T10:10:17.000Z",
       "feature": "extract",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Extract every named entity, date, amount and identifier from the record as JSON.",
       "prompt": "Record: Purchase order PO-7710, 120 units SKU 3391, delivery by 09-20",
       "maxTokens": 420
@@ -268,7 +268,7 @@
     {
       "timestamp": "2026-09-03T10:41:26.000Z",
       "feature": "summarize",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You summarize internal documents in five bullet points for a busy reader.",
       "prompt": "Document: Design doc: moving the ingestion pipeline from cron to queue workers. Summarize it in five bullet points.",
       "maxTokens": 520
@@ -276,7 +276,7 @@
     {
       "timestamp": "2026-09-03T10:41:46.000Z",
       "feature": "classify",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: Can you add dark mode to the mobile app?",
       "maxTokens": 112
@@ -284,7 +284,7 @@
     {
       "timestamp": "2026-09-03T10:52:33.000Z",
       "feature": "chat",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You are the in-app assistant for a SaaS analytics product. Be brief and accurate.",
       "prompt": "Is it safe to delete the staging workspace?",
       "maxTokens": 580
@@ -292,7 +292,7 @@
     {
       "timestamp": "2026-09-03T10:58:21.000Z",
       "feature": "extract",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Extract every named entity, date, amount and identifier from the record as JSON.",
       "prompt": "Record: Purchase order PO-7710, 120 units SKU 3391, delivery by 09-20",
       "maxTokens": 420
@@ -300,7 +300,7 @@
     {
       "timestamp": "2026-09-03T11:47:20.000Z",
       "feature": "chat",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You are the in-app assistant for a SaaS analytics product. Be brief and accurate.",
       "prompt": "Draft a polite reply to a customer asking for a refund.",
       "maxTokens": 580
@@ -308,7 +308,7 @@
     {
       "timestamp": "2026-09-03T11:51:17.000Z",
       "feature": "extract",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Extract every named entity, date, amount and identifier from the record as JSON.",
       "prompt": "Record: Order #A1938: 3x Model K keyboard, ship to Austin TX, net 30",
       "maxTokens": 420
@@ -316,7 +316,7 @@
     {
       "timestamp": "2026-09-03T12:33:49.000Z",
       "feature": "summarize",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You summarize internal documents in five bullet points for a busy reader.",
       "prompt": "Document: Security audit findings and remediation plan, 31 items. Summarize it in five bullet points.",
       "maxTokens": 520
@@ -324,7 +324,7 @@
     {
       "timestamp": "2026-09-03T12:36:58.000Z",
       "feature": "summarize",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You summarize internal documents in five bullet points for a busy reader.",
       "prompt": "Document: Customer interview notes, enterprise segment, 14 interviews. Summarize it in five bullet points.",
       "maxTokens": 520
@@ -332,7 +332,7 @@
     {
       "timestamp": "2026-09-03T14:06:42.000Z",
       "feature": "summarize",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You summarize internal documents in five bullet points for a busy reader.",
       "prompt": "Document: Security audit findings and remediation plan, 31 items. Summarize it in five bullet points.",
       "maxTokens": 520
@@ -340,7 +340,7 @@
     {
       "timestamp": "2026-09-03T15:11:07.000Z",
       "feature": "summarize",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You summarize internal documents in five bullet points for a busy reader.",
       "prompt": "Document: Support retrospective: top 20 ticket themes in August. Summarize it in five bullet points.",
       "maxTokens": 520
@@ -348,7 +348,7 @@
     {
       "timestamp": "2026-09-03T16:20:23.000Z",
       "feature": "extract",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Extract every named entity, date, amount and identifier from the record as JSON.",
       "prompt": "Record: Meeting notes 09-03: decided to sunset the v1 API on 2027-01-31",
       "maxTokens": 420
@@ -356,7 +356,7 @@
     {
       "timestamp": "2026-09-03T16:43:45.000Z",
       "feature": "classify",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: How do I change the email on my account?",
       "maxTokens": 112
@@ -364,7 +364,7 @@
     {
       "timestamp": "2026-09-03T16:51:24.000Z",
       "feature": "classify",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: The PDF import drops every table after page 12.",
       "maxTokens": 112
@@ -372,7 +372,7 @@
     {
       "timestamp": "2026-09-03T17:15:54.000Z",
       "feature": "chat",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You are the in-app assistant for a SaaS analytics product. Be brief and accurate.",
       "prompt": "What does error E2201 mean and how do I fix it?",
       "maxTokens": 580
@@ -380,7 +380,7 @@
     {
       "timestamp": "2026-09-03T18:03:44.000Z",
       "feature": "classify",
-      "model": "claude-haiku-4-5",
+      "model": "claude-haiku-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: Webhook deliveries stopped at 03:14 UTC and never resumed.",
       "maxTokens": 112
@@ -396,7 +396,7 @@
     {
       "timestamp": "2026-09-03T18:32:25.000Z",
       "feature": "classify",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: Webhook deliveries stopped at 03:14 UTC and never resumed.",
       "maxTokens": 112
@@ -404,7 +404,7 @@
     {
       "timestamp": "2026-09-04T08:15:17.000Z",
       "feature": "extract",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Extract every named entity, date, amount and identifier from the record as JSON.",
       "prompt": "Record: Purchase order PO-7710, 120 units SKU 3391, delivery by 09-20",
       "maxTokens": 420
@@ -412,7 +412,7 @@
     {
       "timestamp": "2026-09-04T08:25:52.000Z",
       "feature": "summarize",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You summarize internal documents in five bullet points for a busy reader.",
       "prompt": "Document: Board deck draft: hiring plan and burn rate for FY27. Summarize it in five bullet points.",
       "maxTokens": 520
@@ -420,7 +420,7 @@
     {
       "timestamp": "2026-09-04T08:40:59.000Z",
       "feature": "extract",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Extract every named entity, date, amount and identifier from the record as JSON.",
       "prompt": "Record: Lab report: sample 44-B, pH 7.2, turbidity 1.1 NTU, collected 08-30",
       "maxTokens": 420
@@ -428,7 +428,7 @@
     {
       "timestamp": "2026-09-04T09:20:08.000Z",
       "feature": "summarize",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You summarize internal documents in five bullet points for a busy reader.",
       "prompt": "Document: Board deck draft: hiring plan and burn rate for FY27. Summarize it in five bullet points.",
       "maxTokens": 520
@@ -436,7 +436,7 @@
     {
       "timestamp": "2026-09-04T10:54:10.000Z",
       "feature": "chat",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You are the in-app assistant for a SaaS analytics product. Be brief and accurate.",
       "prompt": "Turn these bullet points into a paragraph for the changelog.",
       "maxTokens": 580
@@ -444,7 +444,7 @@
     {
       "timestamp": "2026-09-04T11:38:10.000Z",
       "feature": "classify",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: The export button does nothing on Firefox 130.",
       "maxTokens": 112
@@ -452,7 +452,7 @@
     {
       "timestamp": "2026-09-04T11:40:54.000Z",
       "feature": "extract",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Extract every named entity, date, amount and identifier from the record as JSON.",
       "prompt": "Record: Resume: staff engineer, 11 years, Go and TypeScript, Denver",
       "maxTokens": 420
@@ -460,7 +460,7 @@
     {
       "timestamp": "2026-09-04T15:28:44.000Z",
       "feature": "classify",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: Webhook deliveries stopped at 03:14 UTC and never resumed.",
       "maxTokens": 112
@@ -468,7 +468,7 @@
     {
       "timestamp": "2026-09-04T15:45:32.000Z",
       "feature": "classify",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: My invoice for August shows two charges for the same seat.",
       "maxTokens": 112
@@ -484,7 +484,7 @@
     {
       "timestamp": "2026-09-04T17:56:02.000Z",
       "feature": "classify",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: Webhook deliveries stopped at 03:14 UTC and never resumed.",
       "maxTokens": 112
@@ -492,7 +492,7 @@
     {
       "timestamp": "2026-09-04T18:02:26.000Z",
       "feature": "summarize",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You summarize internal documents in five bullet points for a busy reader.",
       "prompt": "Document: Q3 platform incident review: 3 Sev-2 incidents, root causes and follow-ups. Summarize it in five bullet points.",
       "maxTokens": 520
@@ -500,7 +500,7 @@
     {
       "timestamp": "2026-09-04T18:04:45.000Z",
       "feature": "chat",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You are the in-app assistant for a SaaS analytics product. Be brief and accurate.",
       "prompt": "What does error E2201 mean and how do I fix it?",
       "maxTokens": 580
@@ -516,7 +516,7 @@
     {
       "timestamp": "2026-09-04T19:04:26.000Z",
       "feature": "classify",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: Please delete my account and all my data.",
       "maxTokens": 112
@@ -524,7 +524,7 @@
     {
       "timestamp": "2026-09-04T19:48:37.000Z",
       "feature": "extract",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Extract every named entity, date, amount and identifier from the record as JSON.",
       "prompt": "Record: Order #A1938: 3x Model K keyboard, ship to Austin TX, net 30",
       "maxTokens": 420
@@ -532,7 +532,7 @@
     {
       "timestamp": "2026-09-05T08:20:29.000Z",
       "feature": "summarize",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You summarize internal documents in five bullet points for a busy reader.",
       "prompt": "Document: Board deck draft: hiring plan and burn rate for FY27. Summarize it in five bullet points.",
       "maxTokens": 520
@@ -540,7 +540,7 @@
     {
       "timestamp": "2026-09-05T10:07:50.000Z",
       "feature": "extract",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Extract every named entity, date, amount and identifier from the record as JSON.",
       "prompt": "Record: Meeting notes 09-03: decided to sunset the v1 API on 2027-01-31",
       "maxTokens": 420
@@ -548,7 +548,7 @@
     {
       "timestamp": "2026-09-05T10:36:12.000Z",
       "feature": "extract",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Extract every named entity, date, amount and identifier from the record as JSON.",
       "prompt": "Record: Invoice 2291 from Northwind Supplies, due 2026-10-01, total 4,820.00 USD",
       "maxTokens": 420
@@ -556,7 +556,7 @@
     {
       "timestamp": "2026-09-05T10:52:43.000Z",
       "feature": "classify",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: Webhook deliveries stopped at 03:14 UTC and never resumed.",
       "maxTokens": 112
@@ -572,7 +572,7 @@
     {
       "timestamp": "2026-09-05T14:01:19.000Z",
       "feature": "extract",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Extract every named entity, date, amount and identifier from the record as JSON.",
       "prompt": "Record: Meeting notes 09-03: decided to sunset the v1 API on 2027-01-31",
       "maxTokens": 420
@@ -580,7 +580,7 @@
     {
       "timestamp": "2026-09-05T14:57:44.000Z",
       "feature": "classify",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: The export button does nothing on Firefox 130.",
       "maxTokens": 112
@@ -588,7 +588,7 @@
     {
       "timestamp": "2026-09-05T18:13:00.000Z",
       "feature": "chat",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You are the in-app assistant for a SaaS analytics product. Be brief and accurate.",
       "prompt": "Is it safe to delete the staging workspace?",
       "maxTokens": 580
@@ -620,7 +620,7 @@
     {
       "timestamp": "2026-09-05T19:43:31.000Z",
       "feature": "classify",
-      "model": "claude-haiku-4-5",
+      "model": "claude-haiku-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: The export button does nothing on Firefox 130.",
       "maxTokens": 112
@@ -628,7 +628,7 @@
     {
       "timestamp": "2026-09-05T19:51:03.000Z",
       "feature": "summarize",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You summarize internal documents in five bullet points for a busy reader.",
       "prompt": "Document: Product requirements: usage based billing, v2. Summarize it in five bullet points.",
       "maxTokens": 520
@@ -636,7 +636,7 @@
     {
       "timestamp": "2026-09-06T08:07:59.000Z",
       "feature": "classify",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: We were charged after cancelling the plan last month.",
       "maxTokens": 112
@@ -644,7 +644,7 @@
     {
       "timestamp": "2026-09-06T08:41:22.000Z",
       "feature": "extract",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Extract every named entity, date, amount and identifier from the record as JSON.",
       "prompt": "Record: Resume: staff engineer, 11 years, Go and TypeScript, Denver",
       "maxTokens": 420
@@ -652,7 +652,7 @@
     {
       "timestamp": "2026-09-06T09:17:18.000Z",
       "feature": "summarize",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You summarize internal documents in five bullet points for a busy reader.",
       "prompt": "Document: Customer interview notes, enterprise segment, 14 interviews. Summarize it in five bullet points.",
       "maxTokens": 520
@@ -668,7 +668,7 @@
     {
       "timestamp": "2026-09-06T11:11:07.000Z",
       "feature": "classify",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: Our SSO login loops back to the sign in page.",
       "maxTokens": 112
@@ -676,7 +676,7 @@
     {
       "timestamp": "2026-09-06T11:35:18.000Z",
       "feature": "classify",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: The PDF import drops every table after page 12.",
       "maxTokens": 112
@@ -684,7 +684,7 @@
     {
       "timestamp": "2026-09-06T11:37:59.000Z",
       "feature": "classify",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: Requesting an SOC 2 report for our vendor review.",
       "maxTokens": 112
@@ -692,7 +692,7 @@
     {
       "timestamp": "2026-09-06T12:01:04.000Z",
       "feature": "summarize",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You summarize internal documents in five bullet points for a busy reader.",
       "prompt": "Document: Support retrospective: top 20 ticket themes in August. Summarize it in five bullet points.",
       "maxTokens": 520
@@ -700,7 +700,7 @@
     {
       "timestamp": "2026-09-06T12:58:47.000Z",
       "feature": "classify",
-      "model": "claude-haiku-4-5",
+      "model": "claude-haiku-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: Can you add dark mode to the mobile app?",
       "maxTokens": 112
@@ -708,7 +708,7 @@
     {
       "timestamp": "2026-09-06T13:24:58.000Z",
       "feature": "extract",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Extract every named entity, date, amount and identifier from the record as JSON.",
       "prompt": "Record: Lease agreement, 1200 sq ft office, 36 months, 2 months free",
       "maxTokens": 420
@@ -724,7 +724,7 @@
     {
       "timestamp": "2026-09-06T14:14:24.000Z",
       "feature": "extract",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Extract every named entity, date, amount and identifier from the record as JSON.",
       "prompt": "Record: Lab report: sample 44-B, pH 7.2, turbidity 1.1 NTU, collected 08-30",
       "maxTokens": 420
@@ -732,7 +732,7 @@
     {
       "timestamp": "2026-09-06T14:19:53.000Z",
       "feature": "chat",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You are the in-app assistant for a SaaS analytics product. Be brief and accurate.",
       "prompt": "Explain the difference between our Team and Business plans.",
       "maxTokens": 580
@@ -740,7 +740,7 @@
     {
       "timestamp": "2026-09-06T14:43:07.000Z",
       "feature": "classify",
-      "model": "claude-haiku-4-5",
+      "model": "claude-haiku-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: Is there a student discount?",
       "maxTokens": 112
@@ -748,7 +748,7 @@
     {
       "timestamp": "2026-09-06T15:17:32.000Z",
       "feature": "classify",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: We were charged after cancelling the plan last month.",
       "maxTokens": 112
@@ -756,7 +756,7 @@
     {
       "timestamp": "2026-09-06T16:21:06.000Z",
       "feature": "chat",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You are the in-app assistant for a SaaS analytics product. Be brief and accurate.",
       "prompt": "Write a release note for the new export feature.",
       "maxTokens": 580
@@ -764,7 +764,7 @@
     {
       "timestamp": "2026-09-06T16:37:19.000Z",
       "feature": "extract",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Extract every named entity, date, amount and identifier from the record as JSON.",
       "prompt": "Record: Meeting notes 09-03: decided to sunset the v1 API on 2027-01-31",
       "maxTokens": 420
@@ -772,7 +772,7 @@
     {
       "timestamp": "2026-09-06T16:43:21.000Z",
       "feature": "classify",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: The PDF import drops every table after page 12.",
       "maxTokens": 112
@@ -780,7 +780,7 @@
     {
       "timestamp": "2026-09-06T16:45:55.000Z",
       "feature": "classify",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: Our SSO login loops back to the sign in page.",
       "maxTokens": 112
@@ -788,7 +788,7 @@
     {
       "timestamp": "2026-09-06T19:16:04.000Z",
       "feature": "classify",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: The export button does nothing on Firefox 130.",
       "maxTokens": 112
@@ -796,7 +796,7 @@
     {
       "timestamp": "2026-09-06T19:18:04.000Z",
       "feature": "summarize",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You summarize internal documents in five bullet points for a busy reader.",
       "prompt": "Document: Q3 platform incident review: 3 Sev-2 incidents, root causes and follow-ups. Summarize it in five bullet points.",
       "maxTokens": 520
@@ -804,7 +804,7 @@
     {
       "timestamp": "2026-09-06T19:39:10.000Z",
       "feature": "extract",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Extract every named entity, date, amount and identifier from the record as JSON.",
       "prompt": "Record: Meeting notes 09-03: decided to sunset the v1 API on 2027-01-31",
       "maxTokens": 420
@@ -828,7 +828,7 @@
     {
       "timestamp": "2026-09-07T10:31:06.000Z",
       "feature": "classify",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: The export button does nothing on Firefox 130.",
       "maxTokens": 112
@@ -836,7 +836,7 @@
     {
       "timestamp": "2026-09-07T10:59:11.000Z",
       "feature": "extract",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Extract every named entity, date, amount and identifier from the record as JSON.",
       "prompt": "Record: Invoice 2291 from Northwind Supplies, due 2026-10-01, total 4,820.00 USD",
       "maxTokens": 420
@@ -844,7 +844,7 @@
     {
       "timestamp": "2026-09-07T12:46:42.000Z",
       "feature": "classify",
-      "model": "claude-haiku-4-5",
+      "model": "claude-haiku-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: Requesting an SOC 2 report for our vendor review.",
       "maxTokens": 112
@@ -852,7 +852,7 @@
     {
       "timestamp": "2026-09-07T13:11:21.000Z",
       "feature": "summarize",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You summarize internal documents in five bullet points for a busy reader.",
       "prompt": "Document: Q3 platform incident review: 3 Sev-2 incidents, root causes and follow-ups. Summarize it in five bullet points.",
       "maxTokens": 520
@@ -860,7 +860,7 @@
     {
       "timestamp": "2026-09-07T13:14:26.000Z",
       "feature": "classify",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: Please delete my account and all my data.",
       "maxTokens": 112
@@ -868,7 +868,7 @@
     {
       "timestamp": "2026-09-07T13:50:43.000Z",
       "feature": "summarize",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You summarize internal documents in five bullet points for a busy reader.",
       "prompt": "Document: Vendor contract renewal for the data warehouse, 42 pages. Summarize it in five bullet points.",
       "maxTokens": 520
@@ -876,7 +876,7 @@
     {
       "timestamp": "2026-09-07T14:32:18.000Z",
       "feature": "classify",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: Is there a student discount?",
       "maxTokens": 112
@@ -884,7 +884,7 @@
     {
       "timestamp": "2026-09-07T14:36:48.000Z",
       "feature": "chat",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You are the in-app assistant for a SaaS analytics product. Be brief and accurate.",
       "prompt": "Why is my dashboard showing yesterday's numbers?",
       "maxTokens": 580
@@ -892,7 +892,7 @@
     {
       "timestamp": "2026-09-07T15:02:16.000Z",
       "feature": "summarize",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You summarize internal documents in five bullet points for a busy reader.",
       "prompt": "Document: Security audit findings and remediation plan, 31 items. Summarize it in five bullet points.",
       "maxTokens": 520
@@ -900,7 +900,7 @@
     {
       "timestamp": "2026-09-07T15:44:50.000Z",
       "feature": "chat",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "You are the in-app assistant for a SaaS analytics product. Be brief and accurate.",
       "prompt": "What does error E2201 mean and how do I fix it?",
       "maxTokens": 580
@@ -908,7 +908,7 @@
     {
       "timestamp": "2026-09-07T15:54:11.000Z",
       "feature": "extract",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Extract every named entity, date, amount and identifier from the record as JSON.",
       "prompt": "Record: Meeting notes 09-03: decided to sunset the v1 API on 2027-01-31",
       "maxTokens": 420
@@ -932,7 +932,7 @@
     {
       "timestamp": "2026-09-07T17:27:27.000Z",
       "feature": "classify",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: Can you add dark mode to the mobile app?",
       "maxTokens": 112
@@ -940,7 +940,7 @@
     {
       "timestamp": "2026-09-07T17:59:42.000Z",
       "feature": "extract",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Extract every named entity, date, amount and identifier from the record as JSON.",
       "prompt": "Record: Lease agreement, 1200 sq ft office, 36 months, 2 months free",
       "maxTokens": 420
@@ -948,7 +948,7 @@
     {
       "timestamp": "2026-09-07T18:03:52.000Z",
       "feature": "extract",
-      "model": "claude-sonnet-4-5",
+      "model": "claude-sonnet-5-5",
       "system": "Extract every named entity, date, amount and identifier from the record as JSON.",
       "prompt": "Record: Meeting notes 09-03: decided to sunset the v1 API on 2027-01-31",
       "maxTokens": 420
@@ -956,7 +956,7 @@
     {
       "timestamp": "2026-09-07T19:35:08.000Z",
       "feature": "classify",
-      "model": "claude-haiku-4-5",
+      "model": "claude-haiku-5-5",
       "system": "Classify the support ticket as one of: billing, bug, feature, account, other. Reply with the label only.",
       "prompt": "Ticket: Search returns results from a workspace I left.",
       "maxTokens": 112

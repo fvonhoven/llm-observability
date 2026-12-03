@@ -4,7 +4,7 @@ import { hashRequest } from "../hash.ts";
 import { ReplayError, recordingClient, replayClient, type ReplayEntry } from "./replay.ts";
 import type { ChatRequest } from "./types.ts";
 
-const req: ChatRequest = { model: "claude-haiku-4-5", messages: [{ role: "user", content: "hi" }] };
+const req: ChatRequest = { model: "claude-haiku-5-5", messages: [{ role: "user", content: "hi" }] };
 
 describe("replay client", () => {
   it("serves recorded responses in order and re-throws recorded errors with latency", async () => {

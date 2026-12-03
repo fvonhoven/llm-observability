@@ -11,13 +11,13 @@ const rec = (over: Partial<CallRecord>): CallRecord => ({
   id: `r${++n}`,
   timestamp: "2026-09-01T10:00:00.000Z",
   feature: "chat",
-  model: "claude-sonnet-4-5",
+  model: "claude-sonnet-5-5",
   promptHash: "h1",
   promptPreview: "p",
   latencyMs: 100,
   inputTokens: 1000,
   outputTokens: 100,
-  costUsd: 0.0045, // sonnet: 1000 * 3 + 100 * 15 per million
+  costUsd: 0.003, // sonnet: 1000 * 2 + 100 * 10 per million
   error: null,
   ...over,
 });
@@ -25,8 +25,8 @@ const rec = (over: Partial<CallRecord>): CallRecord => ({
 const records: CallRecord[] = [
   rec({ feature: "summarize", latencyMs: 3000 }),
   rec({ feature: "summarize", latencyMs: 5000 }),
-  rec({ feature: "classify", model: "claude-haiku-4-5", promptHash: "h2", inputTokens: 500, outputTokens: 10, costUsd: 0.00055, latencyMs: 400 }),
-  rec({ feature: "classify", promptHash: "h3", inputTokens: 500, outputTokens: 10, costUsd: 0.00165, latencyMs: 900 }),
+  rec({ feature: "classify", model: "claude-haiku-5-5", promptHash: "h2", inputTokens: 500, outputTokens: 10, costUsd: 0.000055, latencyMs: 400 }),
+  rec({ feature: "classify", promptHash: "h3", inputTokens: 500, outputTokens: 10, costUsd: 0.0011, latencyMs: 900 }),
   rec({ feature: "classify", promptHash: "h3", inputTokens: 0, outputTokens: 0, costUsd: 0, latencyMs: 30000, error: "timeout", timestamp: "2026-09-03T10:00:00.000Z" }),
 ];
 
@@ -34,17 +34,17 @@ describe("aggregate", () => {
   it("spend per feature sums cost and tokens and sorts by spend", () => {
     const rows = spendBy(records, (r) => r.feature);
     assert.deepEqual(rows.map((r) => r.key), ["summarize", "classify"]);
-    assert.ok(Math.abs(rows[0]!.costUsd - 0.009) < 1e-12);
+    assert.ok(Math.abs(rows[0]!.costUsd - 0.006) < 1e-12);
     assert.equal(rows[0]!.inputTokens, 2000);
     assert.equal(rows[1]!.calls, 3);
     assert.equal(rows[1]!.errors, 1);
-    const total = 0.009 + 0.00055 + 0.00165;
-    assert.ok(Math.abs(rows[0]!.share - 0.009 / total) < 1e-12);
+    const total = 0.006 + 0.000055 + 0.0011;
+    assert.ok(Math.abs(rows[0]!.share - 0.006 / total) < 1e-12);
   });
 
   it("spend per model groups across features", () => {
     const rows = spendBy(records, (r) => r.model);
-    assert.deepEqual(rows.map((r) => [r.key, r.calls]), [["claude-sonnet-4-5", 4], ["claude-haiku-4-5", 1]]);
+    assert.deepEqual(rows.map((r) => [r.key, r.calls]), [["claude-sonnet-5-5", 4], ["claude-haiku-5-5", 1]]);
   });
 
   it("latency percentiles include failed calls", () => {
@@ -99,16 +99,16 @@ describe("aggregate", () => {
 
 describe("what if repricing", () => {
   it("reprices only the moved feature and model, keeps errors at zero, projects monthly", () => {
-    const w = reprice(records, [{ feature: "classify", from: "claude-sonnet-4-5", to: "claude-haiku-4-5" }]);
+    const w = reprice(records, [{ feature: "classify", from: "claude-sonnet-5-5", to: "claude-haiku-5-5" }]);
     const classify = w.rows.find((r) => r.feature === "classify")!;
     assert.equal(classify.calls, 1); // the haiku call and the errored call are not moved
-    // moved call: 500 in, 10 out. sonnet 0.00165 -> haiku 0.00055
-    assert.ok(Math.abs(classify.savingUsd - 0.0011) < 1e-12);
-    assert.ok(Math.abs(classify.projectedUsd - 0.0011) < 1e-12);
+    // moved call: 500 in, 10 out. sonnet 0.0011 -> haiku 0.000055
+    assert.ok(Math.abs(classify.savingUsd - 0.001045) < 1e-12);
+    assert.ok(Math.abs(classify.projectedUsd - 0.00011) < 1e-12);
     const summarize = w.rows.find((r) => r.feature === "summarize")!;
     assert.equal(summarize.savingUsd, 0);
     assert.equal(w.days, 2);
-    assert.ok(Math.abs(w.monthlySavingUsd - (0.0011 / 2) * 30) < 1e-12);
-    assert.match(renderWhatIf(w), /claude-sonnet-4-5 -> claude-haiku-4-5/);
+    assert.ok(Math.abs(w.monthlySavingUsd - (0.001045 / 2) * 30) < 1e-12);
+    assert.match(renderWhatIf(w), /claude-sonnet-5-5 -> claude-haiku-5-5/);
   });
 });

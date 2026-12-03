@@ -10,7 +10,7 @@ const rec = (over: Partial<CallRecord> = {}): CallRecord => ({
   id: "r1",
   timestamp: "2026-09-01T10:00:00.000Z",
   feature: "chat",
-  model: "claude-haiku-4-5",
+  model: "claude-haiku-5-5",
   promptHash: "abc",
   promptPreview: "hi",
   latencyMs: 100,

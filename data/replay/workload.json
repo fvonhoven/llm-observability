@@ -5,7 +5,7 @@
     {
       "requestHash": "9da93e9666c0",
       "response": {
-        "text": "[recorded classify output for claude-sonnet-4-5]",
+        "text": "[recorded classify output for claude-sonnet-5-5]",
         "inputTokens": 356,
         "outputTokens": 6,
         "latencyMs": 1367,
@@ -15,7 +15,7 @@
     {
       "requestHash": "df9d42597f07",
       "response": {
-        "text": "[recorded classify output for claude-sonnet-4-5]",
+        "text": "[recorded classify output for claude-sonnet-5-5]",
         "inputTokens": 567,
         "outputTokens": 7,
         "latencyMs": 1441,
@@ -25,7 +25,7 @@
     {
       "requestHash": "7f23c591c744",
       "response": {
-        "text": "[recorded classify output for claude-sonnet-4-5]",
+        "text": "[recorded classify output for claude-sonnet-5-5]",
         "inputTokens": 371,
         "outputTokens": 5,
         "latencyMs": 1155,
@@ -35,7 +35,7 @@
     {
       "requestHash": "57ae3471a6f6",
       "response": {
-        "text": "[recorded classify output for claude-haiku-4-5]",
+        "text": "[recorded classify output for claude-haiku-5-5]",
         "inputTokens": 549,
         "outputTokens": 10,
         "latencyMs": 530,
@@ -45,7 +45,7 @@
     {
       "requestHash": "63119bf29f79",
       "response": {
-        "text": "[recorded summarize output for claude-sonnet-4-5]",
+        "text": "[recorded summarize output for claude-sonnet-5-5]",
         "inputTokens": 2285,
         "outputTokens": 288,
         "latencyMs": 4804,
@@ -55,7 +55,7 @@
     {
       "requestHash": "4a281440d346",
       "response": {
-        "text": "[recorded classify output for claude-haiku-4-5]",
+        "text": "[recorded classify output for claude-haiku-5-5]",
         "inputTokens": 560,
         "outputTokens": 9,
         "latencyMs": 736,
@@ -65,7 +65,7 @@
     {
       "requestHash": "a016b3933c63",
       "response": {
-        "text": "[recorded extract output for claude-sonnet-4-5]",
+        "text": "[recorded extract output for claude-sonnet-5-5]",
         "inputTokens": 1308,
         "outputTokens": 284,
         "latencyMs": 2343,
@@ -75,7 +75,7 @@
     {
       "requestHash": "338ff634300b",
       "response": {
-        "text": "[recorded chat output for claude-sonnet-4-5]",
+        "text": "[recorded chat output for claude-sonnet-5-5]",
         "inputTokens": 469,
         "outputTokens": 137,
         "latencyMs": 2798,
@@ -85,7 +85,7 @@
     {
       "requestHash": "bdaccb2b0e10",
       "response": {
-        "text": "[recorded classify output for claude-sonnet-4-5]",
+        "text": "[recorded classify output for claude-sonnet-5-5]",
         "inputTokens": 507,
         "outputTokens": 11,
         "latencyMs": 1581,
@@ -95,7 +95,7 @@
     {
       "requestHash": "9da93e9666c0",
       "response": {
-        "text": "[recorded classify output for claude-sonnet-4-5]",
+        "text": "[recorded classify output for claude-sonnet-5-5]",
         "inputTokens": 542,
         "outputTokens": 6,
         "latencyMs": 768,
@@ -105,7 +105,7 @@
     {
       "requestHash": "c88f3d57b423",
       "response": {
-        "text": "[recorded summarize output for claude-sonnet-4-5]",
+        "text": "[recorded summarize output for claude-sonnet-5-5]",
         "inputTokens": 2810,
         "outputTokens": 210,
         "latencyMs": 3859,
@@ -115,7 +115,7 @@
     {
       "requestHash": "41c3e5de5e1f",
       "response": {
-        "text": "[recorded extract output for claude-sonnet-4-5]",
+        "text": "[recorded extract output for claude-sonnet-5-5]",
         "inputTokens": 1172,
         "outputTokens": 270,
         "latencyMs": 2804,
@@ -125,7 +125,7 @@
     {
       "requestHash": "8ef5a4ae56d0",
       "response": {
-        "text": "[recorded chat output for claude-sonnet-4-5]",
+        "text": "[recorded chat output for claude-sonnet-5-5]",
         "inputTokens": 712,
         "outputTokens": 436,
         "latencyMs": 3682,
@@ -135,7 +135,7 @@
     {
       "requestHash": "338ff634300b",
       "response": {
-        "text": "[recorded chat output for claude-sonnet-4-5]",
+        "text": "[recorded chat output for claude-sonnet-5-5]",
         "inputTokens": 1392,
         "outputTokens": 123,
         "latencyMs": 3471,
@@ -145,7 +145,7 @@
     {
       "requestHash": "df9d42597f07",
       "response": {
-        "text": "[recorded classify output for claude-sonnet-4-5]",
+        "text": "[recorded classify output for claude-sonnet-5-5]",
         "inputTokens": 438,
         "outputTokens": 4,
         "latencyMs": 1171,
@@ -155,7 +155,7 @@
     {
       "requestHash": "431c5cecaa60",
       "response": {
-        "text": "[recorded extract output for claude-sonnet-4-5]",
+        "text": "[recorded extract output for claude-sonnet-5-5]",
         "inputTokens": 1748,
         "outputTokens": 133,
         "latencyMs": 2756,
@@ -165,7 +165,7 @@
     {
       "requestHash": "aa6384514e42",
       "response": {
-        "text": "[recorded chat output for claude-sonnet-4-5]",
+        "text": "[recorded chat output for claude-sonnet-5-5]",
         "inputTokens": 1353,
         "outputTokens": 155,
         "latencyMs": 1809,
@@ -175,7 +175,7 @@
     {
       "requestHash": "7f23c591c744",
       "response": {
-        "text": "[recorded classify output for claude-sonnet-4-5]",
+        "text": "[recorded classify output for claude-sonnet-5-5]",
         "inputTokens": 318,
         "outputTokens": 5,
         "latencyMs": 1195,
@@ -185,7 +185,7 @@
     {
       "requestHash": "d7d8b743efa8",
       "response": {
-        "text": "[recorded extract output for claude-sonnet-4-5]",
+        "text": "[recorded extract output for claude-sonnet-5-5]",
         "inputTokens": 1568,
         "outputTokens": 133,
         "latencyMs": 2942,
@@ -195,7 +195,7 @@
     {
       "requestHash": "d7d8b743efa8",
       "response": {
-        "text": "[recorded extract output for claude-sonnet-4-5]",
+        "text": "[recorded extract output for claude-sonnet-5-5]",
         "inputTokens": 1418,
         "outputTokens": 315,
         "latencyMs": 4122,
@@ -205,7 +205,7 @@
     {
       "requestHash": "c88f3d57b423",
       "response": {
-        "text": "[recorded summarize output for claude-sonnet-4-5]",
+        "text": "[recorded summarize output for claude-sonnet-5-5]",
         "inputTokens": 2238,
         "outputTokens": 305,
         "latencyMs": 2854,
@@ -215,7 +215,7 @@
     {
       "requestHash": "43cbcd6d71cb",
       "response": {
-        "text": "[recorded classify output for claude-sonnet-4-5]",
+        "text": "[recorded classify output for claude-sonnet-5-5]",
         "inputTokens": 309,
         "outputTokens": 10,
         "latencyMs": 748,
@@ -235,7 +235,7 @@
     {
       "requestHash": "c88f3d57b423",
       "response": {
-        "text": "[recorded summarize output for claude-sonnet-4-5]",
+        "text": "[recorded summarize output for claude-sonnet-5-5]",
         "inputTokens": 1858,
         "outputTokens": 198,
         "latencyMs": 2342,
@@ -252,7 +252,7 @@
     {
       "requestHash": "5117940734ba",
       "response": {
-        "text": "[recorded extract output for claude-sonnet-4-5]",
+        "text": "[recorded extract output for claude-sonnet-5-5]",
         "inputTokens": 1518,
         "outputTokens": 217,
         "latencyMs": 1937,
@@ -262,7 +262,7 @@
     {
       "requestHash": "7c45d0d31ac2",
       "response": {
-        "text": "[recorded extract output for claude-sonnet-4-5]",
+        "text": "[recorded extract output for claude-sonnet-5-5]",
         "inputTokens": 1433,
         "outputTokens": 194,
         "latencyMs": 2956,
@@ -272,7 +272,7 @@
     {
       "requestHash": "9923fc46fe80",
       "response": {
-        "text": "[recorded classify output for claude-sonnet-4-5]",
+        "text": "[recorded classify output for claude-sonnet-5-5]",
         "inputTokens": 377,
         "outputTokens": 8,
         "latencyMs": 985,
@@ -282,7 +282,7 @@
     {
       "requestHash": "af1e4e1f8bbb",
       "response": {
-        "text": "[recorded chat output for claude-sonnet-4-5]",
+        "text": "[recorded chat output for claude-sonnet-5-5]",
         "inputTokens": 463,
         "outputTokens": 130,
         "latencyMs": 1663,
@@ -292,7 +292,7 @@
     {
       "requestHash": "5117940734ba",
       "response": {
-        "text": "[recorded extract output for claude-sonnet-4-5]",
+        "text": "[recorded extract output for claude-sonnet-5-5]",
         "inputTokens": 1108,
         "outputTokens": 251,
         "latencyMs": 3496,
@@ -312,7 +312,7 @@
     {
       "requestHash": "41c3e5de5e1f",
       "response": {
-        "text": "[recorded extract output for claude-sonnet-4-5]",
+        "text": "[recorded extract output for claude-sonnet-5-5]",
         "inputTokens": 1164,
         "outputTokens": 316,
         "latencyMs": 3979,
@@ -322,7 +322,7 @@
     {
       "requestHash": "e33e2248aab2",
       "response": {
-        "text": "[recorded extract output for claude-sonnet-4-5]",
+        "text": "[recorded extract output for claude-sonnet-5-5]",
         "inputTokens": 2067,
         "outputTokens": 139,
         "latencyMs": 2688,
@@ -332,7 +332,7 @@
     {
       "requestHash": "c88f3d57b423",
       "response": {
-        "text": "[recorded summarize output for claude-sonnet-4-5]",
+        "text": "[recorded summarize output for claude-sonnet-5-5]",
         "inputTokens": 2442,
         "outputTokens": 419,
         "latencyMs": 2463,
@@ -342,7 +342,7 @@
     {
       "requestHash": "0e07bbd992bb",
       "response": {
-        "text": "[recorded classify output for claude-sonnet-4-5]",
+        "text": "[recorded classify output for claude-sonnet-5-5]",
         "inputTokens": 513,
         "outputTokens": 10,
         "latencyMs": 1030,
@@ -352,7 +352,7 @@
     {
       "requestHash": "bfed90b5988a",
       "response": {
-        "text": "[recorded chat output for claude-sonnet-4-5]",
+        "text": "[recorded chat output for claude-sonnet-5-5]",
         "inputTokens": 483,
         "outputTokens": 406,
         "latencyMs": 3906,
@@ -362,7 +362,7 @@
     {
       "requestHash": "e33e2248aab2",
       "response": {
-        "text": "[recorded extract output for claude-sonnet-4-5]",
+        "text": "[recorded extract output for claude-sonnet-5-5]",
         "inputTokens": 1832,
         "outputTokens": 213,
         "latencyMs": 3959,
@@ -372,7 +372,7 @@
     {
       "requestHash": "41f99bb559d4",
       "response": {
-        "text": "[recorded chat output for claude-sonnet-4-5]",
+        "text": "[recorded chat output for claude-sonnet-5-5]",
         "inputTokens": 561,
         "outputTokens": 431,
         "latencyMs": 2029,
@@ -382,7 +382,7 @@
     {
       "requestHash": "575cdc203f69",
       "response": {
-        "text": "[recorded extract output for claude-sonnet-4-5]",
+        "text": "[recorded extract output for claude-sonnet-5-5]",
         "inputTokens": 1357,
         "outputTokens": 219,
         "latencyMs": 2533,
@@ -392,7 +392,7 @@
     {
       "requestHash": "63119bf29f79",
       "response": {
-        "text": "[recorded summarize output for claude-sonnet-4-5]",
+        "text": "[recorded summarize output for claude-sonnet-5-5]",
         "inputTokens": 3194,
         "outputTokens": 241,
         "latencyMs": 2970,
@@ -402,7 +402,7 @@
     {
       "requestHash": "eeb1a24ab246",
       "response": {
-        "text": "[recorded summarize output for claude-sonnet-4-5]",
+        "text": "[recorded summarize output for claude-sonnet-5-5]",
         "inputTokens": 2060,
         "outputTokens": 194,
         "latencyMs": 4728,
@@ -412,7 +412,7 @@
     {
       "requestHash": "63119bf29f79",
       "response": {
-        "text": "[recorded summarize output for claude-sonnet-4-5]",
+        "text": "[recorded summarize output for claude-sonnet-5-5]",
         "inputTokens": 2508,
         "outputTokens": 300,
         "latencyMs": 2259,
@@ -422,7 +422,7 @@
     {
       "requestHash": "d2e05eb76053",
       "response": {
-        "text": "[recorded summarize output for claude-sonnet-4-5]",
+        "text": "[recorded summarize output for claude-sonnet-5-5]",
         "inputTokens": 1730,
         "outputTokens": 368,
         "latencyMs": 2725,
@@ -432,7 +432,7 @@
     {
       "requestHash": "d7d8b743efa8",
       "response": {
-        "text": "[recorded extract output for claude-sonnet-4-5]",
+        "text": "[recorded extract output for claude-sonnet-5-5]",
         "inputTokens": 1251,
         "outputTokens": 133,
         "latencyMs": 2483,
@@ -442,7 +442,7 @@
     {
       "requestHash": "9923fc46fe80",
       "response": {
-        "text": "[recorded classify output for claude-sonnet-4-5]",
+        "text": "[recorded classify output for claude-sonnet-5-5]",
         "inputTokens": 341,
         "outputTokens": 7,
         "latencyMs": 859,
@@ -452,7 +452,7 @@
     {
       "requestHash": "db07d65c8704",
       "response": {
-        "text": "[recorded classify output for claude-sonnet-4-5]",
+        "text": "[recorded classify output for claude-sonnet-5-5]",
         "inputTokens": 297,
         "outputTokens": 9,
         "latencyMs": 1261,
@@ -462,7 +462,7 @@
     {
       "requestHash": "960051b52d0f",
       "response": {
-        "text": "[recorded chat output for claude-sonnet-4-5]",
+        "text": "[recorded chat output for claude-sonnet-5-5]",
         "inputTokens": 541,
         "outputTokens": 467,
         "latencyMs": 3627,
@@ -472,7 +472,7 @@
     {
       "requestHash": "4a281440d346",
       "response": {
-        "text": "[recorded classify output for claude-haiku-4-5]",
+        "text": "[recorded classify output for claude-haiku-5-5]",
         "inputTokens": 456,
         "outputTokens": 11,
         "latencyMs": 356,
@@ -492,7 +492,7 @@
     {
       "requestHash": "19e42bd4a94c",
       "response": {
-        "text": "[recorded classify output for claude-sonnet-4-5]",
+        "text": "[recorded classify output for claude-sonnet-5-5]",
         "inputTokens": 373,
         "outputTokens": 7,
         "latencyMs": 763,
@@ -502,7 +502,7 @@
     {
       "requestHash": "e33e2248aab2",
       "response": {
-        "text": "[recorded extract output for claude-sonnet-4-5]",
+        "text": "[recorded extract output for claude-sonnet-5-5]",
         "inputTokens": 1538,
         "outputTokens": 141,
         "latencyMs": 1809,
@@ -512,7 +512,7 @@
     {
       "requestHash": "e979c67deb13",
       "response": {
-        "text": "[recorded summarize output for claude-sonnet-4-5]",
+        "text": "[recorded summarize output for claude-sonnet-5-5]",
         "inputTokens": 1534,
         "outputTokens": 268,
         "latencyMs": 4393,
@@ -522,7 +522,7 @@
     {
       "requestHash": "a016b3933c63",
       "response": {
-        "text": "[recorded extract output for claude-sonnet-4-5]",
+        "text": "[recorded extract output for claude-sonnet-5-5]",
         "inputTokens": 1271,
         "outputTokens": 313,
         "latencyMs": 2688,
@@ -532,7 +532,7 @@
     {
       "requestHash": "e979c67deb13",
       "response": {
-        "text": "[recorded summarize output for claude-sonnet-4-5]",
+        "text": "[recorded summarize output for claude-sonnet-5-5]",
         "inputTokens": 1998,
         "outputTokens": 187,
         "latencyMs": 5243,
@@ -542,7 +542,7 @@
     {
       "requestHash": "338ff634300b",
       "response": {
-        "text": "[recorded chat output for claude-sonnet-4-5]",
+        "text": "[recorded chat output for claude-sonnet-5-5]",
         "inputTokens": 1409,
         "outputTokens": 330,
         "latencyMs": 2425,
@@ -552,7 +552,7 @@
     {
       "requestHash": "7f23c591c744",
       "response": {
-        "text": "[recorded classify output for claude-sonnet-4-5]",
+        "text": "[recorded classify output for claude-sonnet-5-5]",
         "inputTokens": 420,
         "outputTokens": 8,
         "latencyMs": 800,
@@ -562,7 +562,7 @@
     {
       "requestHash": "41c3e5de5e1f",
       "response": {
-        "text": "[recorded extract output for claude-sonnet-4-5]",
+        "text": "[recorded extract output for claude-sonnet-5-5]",
         "inputTokens": 1197,
         "outputTokens": 241,
         "latencyMs": 2246,
@@ -572,7 +572,7 @@
     {
       "requestHash": "19e42bd4a94c",
       "response": {
-        "text": "[recorded classify output for claude-sonnet-4-5]",
+        "text": "[recorded classify output for claude-sonnet-5-5]",
         "inputTokens": 287,
         "outputTokens": 11,
         "latencyMs": 1389,
@@ -582,7 +582,7 @@
     {
       "requestHash": "df9d42597f07",
       "response": {
-        "text": "[recorded classify output for claude-sonnet-4-5]",
+        "text": "[recorded classify output for claude-sonnet-5-5]",
         "inputTokens": 357,
         "outputTokens": 7,
         "latencyMs": 752,
@@ -602,7 +602,7 @@
     {
       "requestHash": "19e42bd4a94c",
       "response": {
-        "text": "[recorded classify output for claude-sonnet-4-5]",
+        "text": "[recorded classify output for claude-sonnet-5-5]",
         "inputTokens": 404,
         "outputTokens": 8,
         "latencyMs": 924,
@@ -612,7 +612,7 @@
     {
       "requestHash": "0311a3b157c9",
       "response": {
-        "text": "[recorded summarize output for claude-sonnet-4-5]",
+        "text": "[recorded summarize output for claude-sonnet-5-5]",
         "inputTokens": 2630,
         "outputTokens": 248,
         "latencyMs": 2589,
@@ -622,7 +622,7 @@
     {
       "requestHash": "960051b52d0f",
       "response": {
-        "text": "[recorded chat output for claude-sonnet-4-5]",
+        "text": "[recorded chat output for claude-sonnet-5-5]",
         "inputTokens": 857,
         "outputTokens": 408,
         "latencyMs": 2242,
@@ -642,7 +642,7 @@
     {
       "requestHash": "43cbcd6d71cb",
       "response": {
-        "text": "[recorded classify output for claude-sonnet-4-5]",
+        "text": "[recorded classify output for claude-sonnet-5-5]",
         "inputTokens": 620,
         "outputTokens": 3,
         "latencyMs": 704,
@@ -652,7 +652,7 @@
     {
       "requestHash": "575cdc203f69",
       "response": {
-        "text": "[recorded extract output for claude-sonnet-4-5]",
+        "text": "[recorded extract output for claude-sonnet-5-5]",
         "inputTokens": 1611,
         "outputTokens": 222,
         "latencyMs": 3416,
@@ -662,7 +662,7 @@
     {
       "requestHash": "e979c67deb13",
       "response": {
-        "text": "[recorded summarize output for claude-sonnet-4-5]",
+        "text": "[recorded summarize output for claude-sonnet-5-5]",
         "inputTokens": 2223,
         "outputTokens": 391,
         "latencyMs": 4907,
@@ -672,7 +672,7 @@
     {
       "requestHash": "d7d8b743efa8",
       "response": {
-        "text": "[recorded extract output for claude-sonnet-4-5]",
+        "text": "[recorded extract output for claude-sonnet-5-5]",
         "inputTokens": 1206,
         "outputTokens": 165,
         "latencyMs": 3812,
@@ -706,7 +706,7 @@
     {
       "requestHash": "d7d8b743efa8",
       "response": {
-        "text": "[recorded extract output for claude-sonnet-4-5]",
+        "text": "[recorded extract output for claude-sonnet-5-5]",
         "inputTokens": 1170,
         "outputTokens": 168,
         "latencyMs": 4085,
@@ -716,7 +716,7 @@
     {
       "requestHash": "7f23c591c744",
       "response": {
-        "text": "[recorded classify output for claude-sonnet-4-5]",
+        "text": "[recorded classify output for claude-sonnet-5-5]",
         "inputTokens": 386,
         "outputTokens": 10,
         "latencyMs": 1018,
@@ -726,7 +726,7 @@
     {
       "requestHash": "bfed90b5988a",
       "response": {
-        "text": "[recorded chat output for claude-sonnet-4-5]",
+        "text": "[recorded chat output for claude-sonnet-5-5]",
         "inputTokens": 838,
         "outputTokens": 409,
         "latencyMs": 1907,
@@ -766,7 +766,7 @@
     {
       "requestHash": "40b6a9caea47",
       "response": {
-        "text": "[recorded classify output for claude-haiku-4-5]",
+        "text": "[recorded classify output for claude-haiku-5-5]",
         "inputTokens": 348,
         "outputTokens": 9,
         "latencyMs": 744,
@@ -776,7 +776,7 @@
     {
       "requestHash": "1250294d32d4",
       "response": {
-        "text": "[recorded summarize output for claude-sonnet-4-5]",
+        "text": "[recorded summarize output for claude-sonnet-5-5]",
         "inputTokens": 2406,
         "outputTokens": 324,
         "latencyMs": 2965,
@@ -786,7 +786,7 @@
     {
       "requestHash": "6d51008c5049",
       "response": {
-        "text": "[recorded classify output for claude-sonnet-4-5]",
+        "text": "[recorded classify output for claude-sonnet-5-5]",
         "inputTokens": 560,
         "outputTokens": 9,
         "latencyMs": 1427,
@@ -796,7 +796,7 @@
     {
       "requestHash": "41c3e5de5e1f",
       "response": {
-        "text": "[recorded extract output for claude-sonnet-4-5]",
+        "text": "[recorded extract output for claude-sonnet-5-5]",
         "inputTokens": 1950,
         "outputTokens": 298,
         "latencyMs": 3508,
@@ -806,7 +806,7 @@
     {
       "requestHash": "eeb1a24ab246",
       "response": {
-        "text": "[recorded summarize output for claude-sonnet-4-5]",
+        "text": "[recorded summarize output for claude-sonnet-5-5]",
         "inputTokens": 2228,
         "outputTokens": 300,
         "latencyMs": 4059,
@@ -826,7 +826,7 @@
     {
       "requestHash": "590bb8d7fd04",
       "response": {
-        "text": "[recorded classify output for claude-sonnet-4-5]",
+        "text": "[recorded classify output for claude-sonnet-5-5]",
         "inputTokens": 443,
         "outputTokens": 7,
         "latencyMs": 1576,
@@ -836,7 +836,7 @@
     {
       "requestHash": "db07d65c8704",
       "response": {
-        "text": "[recorded classify output for claude-sonnet-4-5]",
+        "text": "[recorded classify output for claude-sonnet-5-5]",
         "inputTokens": 286,
         "outputTokens": 9,
         "latencyMs": 1107,
@@ -846,7 +846,7 @@
     {
       "requestHash": "2d23f489153b",
       "response": {
-        "text": "[recorded classify output for claude-sonnet-4-5]",
+        "text": "[recorded classify output for claude-sonnet-5-5]",
         "inputTokens": 387,
         "outputTokens": 10,
         "latencyMs": 957,
@@ -856,7 +856,7 @@
     {
       "requestHash": "d2e05eb76053",
       "response": {
-        "text": "[recorded summarize output for claude-sonnet-4-5]",
+        "text": "[recorded summarize output for claude-sonnet-5-5]",
         "inputTokens": 2036,
         "outputTokens": 259,
         "latencyMs": 4339,
@@ -866,7 +866,7 @@
     {
       "requestHash": "ce86a700f879",
       "response": {
-        "text": "[recorded classify output for claude-haiku-4-5]",
+        "text": "[recorded classify output for claude-haiku-5-5]",
         "inputTokens": 337,
         "outputTokens": 5,
         "latencyMs": 511,
@@ -876,7 +876,7 @@
     {
       "requestHash": "7c45d0d31ac2",
       "response": {
-        "text": "[recorded extract output for claude-sonnet-4-5]",
+        "text": "[recorded extract output for claude-sonnet-5-5]",
         "inputTokens": 1672,
         "outputTokens": 186,
         "latencyMs": 3937,
@@ -896,7 +896,7 @@
     {
       "requestHash": "a016b3933c63",
       "response": {
-        "text": "[recorded extract output for claude-sonnet-4-5]",
+        "text": "[recorded extract output for claude-sonnet-5-5]",
         "inputTokens": 1241,
         "outputTokens": 162,
         "latencyMs": 3043,
@@ -906,7 +906,7 @@
     {
       "requestHash": "aa6384514e42",
       "response": {
-        "text": "[recorded chat output for claude-sonnet-4-5]",
+        "text": "[recorded chat output for claude-sonnet-5-5]",
         "inputTokens": 876,
         "outputTokens": 213,
         "latencyMs": 3426,
@@ -916,7 +916,7 @@
     {
       "requestHash": "362cf3860c6c",
       "response": {
-        "text": "[recorded classify output for claude-haiku-4-5]",
+        "text": "[recorded classify output for claude-haiku-5-5]",
         "inputTokens": 301,
         "outputTokens": 4,
         "latencyMs": 416,
@@ -926,7 +926,7 @@
     {
       "requestHash": "6d51008c5049",
       "response": {
-        "text": "[recorded classify output for claude-sonnet-4-5]",
+        "text": "[recorded classify output for claude-sonnet-5-5]",
         "inputTokens": 321,
         "outputTokens": 5,
         "latencyMs": 1241,
@@ -936,7 +936,7 @@
     {
       "requestHash": "23b0e70fd601",
       "response": {
-        "text": "[recorded chat output for claude-sonnet-4-5]",
+        "text": "[recorded chat output for claude-sonnet-5-5]",
         "inputTokens": 1218,
         "outputTokens": 384,
         "latencyMs": 3724,
@@ -946,7 +946,7 @@
     {
       "requestHash": "d7d8b743efa8",
       "response": {
-        "text": "[recorded extract output for claude-sonnet-4-5]",
+        "text": "[recorded extract output for claude-sonnet-5-5]",
         "inputTokens": 1117,
         "outputTokens": 163,
         "latencyMs": 2352,
@@ -956,7 +956,7 @@
     {
       "requestHash": "db07d65c8704",
       "response": {
-        "text": "[recorded classify output for claude-sonnet-4-5]",
+        "text": "[recorded classify output for claude-sonnet-5-5]",
         "inputTokens": 492,
         "outputTokens": 9,
         "latencyMs": 1358,
@@ -966,7 +966,7 @@
     {
       "requestHash": "590bb8d7fd04",
       "response": {
-        "text": "[recorded classify output for claude-sonnet-4-5]",
+        "text": "[recorded classify output for claude-sonnet-5-5]",
         "inputTokens": 505,
         "outputTokens": 9,
         "latencyMs": 1160,
@@ -976,7 +976,7 @@
     {
       "requestHash": "7f23c591c744",
       "response": {
-        "text": "[recorded classify output for claude-sonnet-4-5]",
+        "text": "[recorded classify output for claude-sonnet-5-5]",
         "inputTokens": 421,
         "outputTokens": 8,
         "latencyMs": 775,
@@ -986,7 +986,7 @@
     {
       "requestHash": "0311a3b157c9",
       "response": {
-        "text": "[recorded summarize output for claude-sonnet-4-5]",
+        "text": "[recorded summarize output for claude-sonnet-5-5]",
         "inputTokens": 2719,
         "outputTokens": 180,
         "latencyMs": 2896,
@@ -996,7 +996,7 @@
     {
       "requestHash": "d7d8b743efa8",
       "response": {
-        "text": "[recorded extract output for claude-sonnet-4-5]",
+        "text": "[recorded extract output for claude-sonnet-5-5]",
         "inputTokens": 1464,
         "outputTokens": 209,
         "latencyMs": 3447,
@@ -1026,7 +1026,7 @@
     {
       "requestHash": "7f23c591c744",
       "response": {
-        "text": "[recorded classify output for claude-sonnet-4-5]",
+        "text": "[recorded classify output for claude-sonnet-5-5]",
         "inputTokens": 307,
         "outputTokens": 3,
         "latencyMs": 1393,
@@ -1043,7 +1043,7 @@
     {
       "requestHash": "3850aedfea29",
       "response": {
-        "text": "[recorded classify output for claude-haiku-4-5]",
+        "text": "[recorded classify output for claude-haiku-5-5]",
         "inputTokens": 331,
         "outputTokens": 7,
         "latencyMs": 587,
@@ -1053,7 +1053,7 @@
     {
       "requestHash": "0311a3b157c9",
       "response": {
-        "text": "[recorded summarize output for claude-sonnet-4-5]",
+        "text": "[recorded summarize output for claude-sonnet-5-5]",
         "inputTokens": 3163,
         "outputTokens": 196,
         "latencyMs": 2622,
@@ -1063,7 +1063,7 @@
     {
       "requestHash": "43cbcd6d71cb",
       "response": {
-        "text": "[recorded classify output for claude-sonnet-4-5]",
+        "text": "[recorded classify output for claude-sonnet-5-5]",
         "inputTokens": 480,
         "outputTokens": 5,
         "latencyMs": 744,
@@ -1073,7 +1073,7 @@
     {
       "requestHash": "b17d3d1465f5",
       "response": {
-        "text": "[recorded summarize output for claude-sonnet-4-5]",
+        "text": "[recorded summarize output for claude-sonnet-5-5]",
         "inputTokens": 2586,
         "outputTokens": 324,
         "latencyMs": 5329,
@@ -1083,7 +1083,7 @@
     {
       "requestHash": "9da93e9666c0",
       "response": {
-        "text": "[recorded classify output for claude-sonnet-4-5]",
+        "text": "[recorded classify output for claude-sonnet-5-5]",
         "inputTokens": 446,
         "outputTokens": 7,
         "latencyMs": 1020,
@@ -1093,7 +1093,7 @@
     {
       "requestHash": "def5f2963204",
       "response": {
-        "text": "[recorded chat output for claude-sonnet-4-5]",
+        "text": "[recorded chat output for claude-sonnet-5-5]",
         "inputTokens": 936,
         "outputTokens": 480,
         "latencyMs": 3598,
@@ -1103,7 +1103,7 @@
     {
       "requestHash": "63119bf29f79",
       "response": {
-        "text": "[recorded summarize output for claude-sonnet-4-5]",
+        "text": "[recorded summarize output for claude-sonnet-5-5]",
         "inputTokens": 2133,
         "outputTokens": 419,
         "latencyMs": 2690,
@@ -1113,7 +1113,7 @@
     {
       "requestHash": "960051b52d0f",
       "response": {
-        "text": "[recorded chat output for claude-sonnet-4-5]",
+        "text": "[recorded chat output for claude-sonnet-5-5]",
         "inputTokens": 1498,
         "outputTokens": 366,
         "latencyMs": 3013,
@@ -1123,7 +1123,7 @@
     {
       "requestHash": "d7d8b743efa8",
       "response": {
-        "text": "[recorded extract output for claude-sonnet-4-5]",
+        "text": "[recorded extract output for claude-sonnet-5-5]",
         "inputTokens": 1714,
         "outputTokens": 213,
         "latencyMs": 3375,
@@ -1153,7 +1153,7 @@
     {
       "requestHash": "0e07bbd992bb",
       "response": {
-        "text": "[recorded classify output for claude-sonnet-4-5]",
+        "text": "[recorded classify output for claude-sonnet-5-5]",
         "inputTokens": 320,
         "outputTokens": 9,
         "latencyMs": 1212,
@@ -1163,7 +1163,7 @@
     {
       "requestHash": "7c45d0d31ac2",
       "response": {
-        "text": "[recorded extract output for claude-sonnet-4-5]",
+        "text": "[recorded extract output for claude-sonnet-5-5]",
         "inputTokens": 953,
         "outputTokens": 258,
         "latencyMs": 4166,
@@ -1173,7 +1173,7 @@
     {
       "requestHash": "d7d8b743efa8",
       "response": {
-        "text": "[recorded extract output for claude-sonnet-4-5]",
+        "text": "[recorded extract output for claude-sonnet-5-5]",
         "inputTokens": 1125,
         "outputTokens": 241,
         "latencyMs": 2128,
@@ -1183,7 +1183,7 @@
     {
       "requestHash": "284ab08a22ee",
       "response": {
-        "text": "[recorded classify output for claude-haiku-4-5]",
+        "text": "[recorded classify output for claude-haiku-5-5]",
         "inputTokens": 386,
         "outputTokens": 11,
         "latencyMs": 716,

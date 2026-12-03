@@ -77,12 +77,12 @@ console.log(renderReport(read, { title: `LLM call report (${live ? "live" : "rep
 console.log();
 console.log(renderBudgets(guard, read.records));
 console.log();
-console.log("== What if: route classify and extract to claude-haiku-4-5 ==");
+console.log("== What if: route classify and extract to claude-haiku-5-5 ==");
 console.log(
   renderWhatIf(
     reprice(read.records, [
-      { feature: "classify", from: "claude-sonnet-4-5", to: "claude-haiku-4-5" },
-      { feature: "extract", from: "claude-sonnet-4-5", to: "claude-haiku-4-5" },
+      { feature: "classify", from: "claude-sonnet-5-5", to: "claude-haiku-5-5" },
+      { feature: "extract", from: "claude-sonnet-5-5", to: "claude-haiku-5-5" },
     ]),
   ),
 );

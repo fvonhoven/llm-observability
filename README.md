@@ -47,6 +47,9 @@ There is no web UI. The consumers of this report are an engineer at a terminal a
 
 ## Results
 
+
+Model note: the numbers below were measured with claude-sonnet-4-5 and claude-haiku-4-5 (and gpt-4o-mini where shown) before Anthropic retired the 4.5 models on November 30, 2026. The code now defaults to claude-sonnet-5-5 and claude-haiku-5-5 at their current list prices, so a fresh `npm run measure` will produce different cost figures. These tables stay until it is re-run.
+
 Live, 2026-11-19. The workload is 120 calls from `data/workload.json`, spread over a simulated week (2026-09-01 to 2026-09-07), sent to the real Anthropic and OpenAI APIs. Responses, token counts and latencies were recorded to `data/replay/workload.live.json`. The block below is `npm run measure` replaying that recording, unedited; a live run prints the same tables with `Mode: live` at the top.
 
 ```
